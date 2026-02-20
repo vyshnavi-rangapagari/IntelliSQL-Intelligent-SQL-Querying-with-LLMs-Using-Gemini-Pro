@@ -1,16 +1,16 @@
 IntelliSQL: Intelligent SQL Querying with LLMs Using Gemini Pro
 
-Team ID : LTVIP2026TMIDS64421
+Team ID : LTVIP2026TMIDS73385
 
 Team Size: 4
 
-Team Leader: Kommu Priya 
+Team Leader: Rangappa Gari Vyshnavi
 
-Team member: Gandikota Prasanna Jyothi
+Team member: Rapuru Manoj Kumar Reddy
 
-Team member: Chappidi Nandini
+Team member: Rayee Gowtham
 
-Team member: Bolligarla Durga Parvathi
+Team member: Sai Harshini Mallela
 
 Project Overview
 
